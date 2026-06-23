@@ -9,8 +9,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Varun • AI & Backend Engineer",
-  description: "Portfolio of Varun, AI Engineer, Backend Developer, and GenAI Builder.",
+  title: "Virat Dwivedi • AI Engineer & Data Scientist",
+  description: "Portfolio of Virat Dwivedi — AI Engineer, Data Scientist, and GenAI Builder specializing in RAG, Agentic Workflows, and ML Systems.",
 };
 
 export default function RootLayout({

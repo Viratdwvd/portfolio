@@ -4,13 +4,13 @@ import { useCallback } from "react";
 import { motion } from "framer-motion";
 
 const topRow = [
-  "C/C++", "PYTHON", "JAVA", "BASH", "FASTAPI", "FLASK", "REST APIS"
+  "PYTHON", "JAVA", "SQL", "FASTAPI", "MACHINE LEARNING", "DEEP LEARNING", "NLP"
 ];
 const middleRow = [
-  "POSTGRESQL", "MYSQL", "MONGODB", "PYTEST", "DOCKER", "AWS", "LINUX"
+  "RAG", "LLM ORCHESTRATION", "VECTOR SEARCH", "LANGCHAIN", "LANGGRAPH", "KAFKA", "POSTGRESQL"
 ];
 const bottomRow = [
-  "PYTORCH", "LANGCHAIN", "RAG", "NLP", "COMPUTER VISION", "SYSTEM DESIGN", "BACKEND"
+  "MLFLOW", "DOCKER", "POWER BI", "TABLEAU", "STREAMLIT", "PYTORCH", "COMPUTER VISION"
 ];
 
 // Multiply by 3 so that the motion remains smooth while keeping DOM size smaller
@@ -106,7 +106,7 @@ export default function Skills() {
             See how this stack comes to life
           </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-white leading-tight">
-            Explore the work that turns capabilities into real products.
+            Explore the work that turns AI capabilities into real-world products.
           </h2>
         </div>
 

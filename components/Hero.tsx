@@ -3,8 +3,8 @@
 import { motion } from "framer-motion";
 
 export default function Hero() {
-    const titleLines = ["AYAN", "BISWA DUTTA"];
-    const roles = ["Backend Engineer", "& AI Specialist"];
+    const titleLines = ["VIRAT", "DWIVEDI"];
+    const roles = ["AI Engineer", "& Data Scientist"];
 
     return (
         <section className="min-h-screen flex flex-col justify-center px-6 pt-20 pb-10">

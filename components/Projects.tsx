@@ -7,37 +7,37 @@ import { FiArrowUpRight } from "react-icons/fi";
 
 const projects = [
   {
-    title: "Chronos",
-    role: "Database Migration",
+    title: "HealthAI Platform",
+    role: "Healthcare Intelligence System",
     year: "2025",
     color: "from-amber-500 to-orange-500",
-    url: "https://github.com/Ayancodes2003",
-    description: "Distributed Database Schema Migration Framework with Automated Rollback.",
-    working: "Architected a version-controlled database migration framework using DAG algorithms, integrating automated rollback with graph-based merge strategies to reduce migration conflicts.",
-    features: ["Python", "MongoDB", "DAG Algorithms", "CI/CD Rollback"],
-    bgImage: "/projects/chronos.png"
+    url: "https://github.com/Viratdwvd",
+    description: "Event-driven microservices architecture enabling a scalable RAG pipeline with hybrid search for healthcare data.",
+    working: "Designed and deployed an event-driven microservices system with a hybrid BM25 + vector search pipeline. Built end-to-end ML pipelines for document ingestion (CSV/PDF parsing, 512-token chunking, embeddings) enabling natural language querying with source citations and confidence scores.",
+    features: ["Python", "LangChain", "Qdrant", "Kafka", "PostgreSQL", "RAG", "Vector Search"],
+    bgImage: "/projects/sentiment-analytics.png"
   },
   {
-    title: "SOMAR",
-    role: "Data Pipeline",
+    title: "AutoInsight",
+    role: "Agentic Data Analysis Platform",
     year: "2025",
     color: "from-orange-500 to-red-500",
-    url: "https://github.com/Ayancodes2003",
-    description: "Socio-Mobility Anomaly Recognition Framework detecting spatio-temporal anomalies.",
-    working: "Modeled a dual-pipeline data processing system fusing trajectory and event streams. Implemented clustering and sequential pattern mining modules to improve cross-stream anomaly correlation precision.",
-    features: ["Python", "ST-DBSCAN", "Prefix Span", "NLP", "Geo-spatial Processing"],
-    bgImage: "/projects/somar.png"
+    url: "https://github.com/Viratdwvd",
+    description: "End-to-end agentic AI pipeline automating multi-step data analysis workflows with LLM orchestration.",
+    working: "Designed a hybrid reasoning-computation architecture separating LLM-driven planning from deterministic data processing. Implemented experiment tracking with MLflow and RAG-based context integration, adopting Git-based branch workflows for modular, reproducible development.",
+    features: ["Python", "FastAPI", "LangGraph", "MLflow", "RAG", "Agentic Workflows"],
+    bgImage: "/projects/autoeda.png"
   },
   {
-    title: "CryptoTracker Pro",
-    role: "Full-Stack Web App",
+    title: "Brain MRI Edema Detection",
+    role: "Medical Image Segmentation",
     year: "2025",
     color: "from-yellow-500 to-amber-500",
-    url: "https://github.com/Ayancodes2003",
-    description: "Real-Time Portfolio Analytics and Recommender Platform.",
-    working: "Engineered a full-stack portfolio tracking system for 100+ assets with automated P&L analytics and millisecond-scale price updates. Optimized caching and API orchestration to reduce external calls.",
-    features: ["React", "TypeScript", "Supabase", "CoinGecko API"],
-    bgImage: "/projects/crypto.png"
+    url: "https://github.com/Viratdwvd",
+    description: "Brain MRI edema detection and segmentation pipeline using FLAIR MRI scans and classical computer vision.",
+    working: "Applied image enhancement, thresholding, and morphological operations for edema segmentation and region extraction. Implemented edge detection and texture analysis using Sobel, Prewitt, Canny, and LBP for feature extraction and segmentation evaluation.",
+    features: ["Python", "OpenCV", "Scikit-image", "NumPy", "Medical Imaging", "Computer Vision"],
+    bgImage: "/projects/diabetes.png"
   }
 ];
 
@@ -83,10 +83,10 @@ export default function Projects() {
         </div>
         <div className="max-w-3xl text-white">
           <h2 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight">
-            Portfolio projects crafted for AI, automation, and growth.
+            Portfolio projects crafted for AI, data science, and intelligent automation.
           </h2>
           <p className="mt-4 text-gray-400 text-base md:text-lg leading-relaxed">
-            Scroll directly to the first project and see the image update instantly as each case study becomes visible.
+            Scroll through to explore each project as it comes into view — from RAG pipelines to medical imaging systems.
           </p>
         </div>
       </div>

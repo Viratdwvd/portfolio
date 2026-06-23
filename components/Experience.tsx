@@ -5,33 +5,13 @@ import { motion, useScroll, useTransform } from "framer-motion";
 
 const experiences = [
   {
-    company: "Webnyay AI",
-    role: "Software Engineering Intern",
-    date: "June 2025 - July 2025",
-    type: "Hybrid",
+    company: "BasketHunt Pvt. Ltd.",
+    role: "Data Science Intern",
+    date: "May 2025 – July 2025",
+    type: "Internship",
     bullets: [
-      "Spearheaded a scalable OCR-to-translation pipeline using FastAPI REST APIs in Python, adhering to SDLC principles, reducing manual effort by 99% and accelerating retrieval speed by 3x across 100K+ records.",
-      "Orchestrated server-side indexing logic for 1M+ legal entities, improving API-based search precision by 50% and enabling 90% faster query time for downstream consumers."
-    ]
-  },
-  {
-    company: "Neophyte Ambience Intelligence",
-    role: "AI Engineering Intern",
-    date: "May 2025 - June 2025",
-    type: "Hybrid",
-    bullets: [
-      "Mechanized complex agentic workflows by integrating LLM services with HITL across containerized pipelines, identifying anomalies and validation checkpoints, slashing manual intervention by 99% across 10K+ prompts.",
-      "Deployed a production-grade RAG retrieval system with API-driven indexing, achieving 95% precision across 20+ evaluation benchmarks for large-scale semantic search."
-    ]
-  },
-  {
-    company: "DRDO Lab (Ministry of Defence - India)",
-    role: "Technical Intern",
-    date: "June 2024 - July 2024",
-    type: "On-site",
-    bullets: [
-      "Synthesized C/C++ algorithms on Linux to analyze sensor data and predict system failures, improving diagnostic accuracy by 99% for flight-path modeling.",
-      "Engineered data validation routines for 10+ defense prototype simulations, ensuring strict compliance with Ministry of Defense SDLC standards and improving data accuracy by 90%."
+      "Built modular Python data pipelines integrating 5+ sources with automated data quality profiling, optimizing bottlenecks to produce analytics-ready datasets for downstream ML workflows.",
+      "Developed 15+ analytical reports; collaborated with business stakeholders end-to-end from requirement gathering through delivery, directly influencing product and business decisions."
     ]
   }
 ];
@@ -72,10 +52,10 @@ export default function Experience() {
               </h2>
               <div className="mt-8 space-y-6 text-gray-300 text-sm md:text-base leading-relaxed">
                 <p>
-                  Computer Science Engineering student specializing in scalable backend platforms and distributed infrastructure with experience building APIs, automation pipelines, and data processing systems.
+                  AI Engineer and Data Scientist with hands-on experience building end-to-end ML pipelines, RAG systems, and agentic AI workflows. Passionate about bridging the gap between cutting-edge research and production-grade systems.
                 </p>
                 <p>
-                  Delivered production-grade solutions across internships and projects involving large-scale data processing and real-time applications following software engineering principles and SDLC. Strong foundation in operating systems, data structures, algorithms, and system design with interest in infrastructure and AI-driven systems.
+                  Delivered data-driven solutions across internships and personal projects involving large-scale data processing, LLM orchestration, and real-time applications. Strong foundation in machine learning, data engineering, and system design with a focus on GenAI and intelligent automation.
                 </p>
               </div>
             </motion.div>
@@ -130,7 +110,7 @@ export default function Experience() {
                 <div className="w-48 h-48 rounded-full border border-amber-500/20 flex items-center justify-center relative">
                   <div className="w-32 h-32 rounded-full border border-orange-500/20 absolute animate-[spin_10s_linear_infinite]"></div>
                   <div className="w-16 h-16 rounded-full bg-amber-500/10 blur-xl"></div>
-                  <span className="absolute text-xs uppercase tracking-widest text-amber-500/50">Building Systems</span>
+                  <span className="absolute text-xs uppercase tracking-widest text-amber-500/50">Building AI Systems</span>
                 </div>
               </div>
               
